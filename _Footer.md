@@ -1,0 +1,1 @@
+Note that all items here are provisional, for discussion purposes. Nothing should be taken as an indication of individual or corporate viewpoint. 
