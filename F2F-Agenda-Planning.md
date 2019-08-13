@@ -9,4 +9,4 @@ There would be blocks left at the end for (a) any topics that required more disc
 
 ## Possible Items For Discussion
 1. Feedback on the IAB proposal;
-2. Feedback on the issue of domain names / identity / first party that Wendall brought up.
+2. Feedback on the issue of domain names / identity / first party that Wendell brought up at [W3C User Consent 2018-10](https://www.w3.org/Privacy/permissions-ws-2018/papers/brad-kulick.pdf)
