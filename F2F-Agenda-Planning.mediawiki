@@ -21,4 +21,4 @@ Add agenda suggestions to the discussion list below. If you're interested in lea
 # Topic: While it may be legally possible to implement aggregated metrics management systems for online advertising, it is likely that anything that involves the processing of personal data, e.g. audience attribution, will require verifiable user consent. Many existing consent management systems are less than adequate both from a legal and user experience perspective. What specific browser support could improve the situation?
 # Ads 101
 # Browsers 101
-# Discussion of the Chrome Privacy Sandbox explainers (https://www.chromium.org/Home/chromium-privacy/privacy-sandbox)
+# Discussion of the Chrome Privacy Sandbox explainers ([https://www.chromium.org/Home/chromium-privacy/privacy-sandbox])
