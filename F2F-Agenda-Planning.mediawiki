@@ -9,16 +9,19 @@ There would be blocks left at the end for (a) any topics that required more disc
 Add agenda suggestions to the discussion list below. If you're interested in leading a session, add your name. 
 
 == Possible Items For Discussion ==
+# Ads 101 (Wendell, Sam, Aram)
+# Browsers and Apps 101 (Sean)
+# Discussion of the Chrome Privacy Sandbox explainers ([https://www.chromium.org/Home/chromium-privacy/privacy-sandbox])(Kleber)
+# Discussion and definition around in-app browser use cases; reasonable user expectations for in-app browser being app vs web, different use cases for web content within apps, application of privacy standards on these browser containers (Sean)
+# Consent management (Mike O'Neill)
+# Safe Harbor APIs<br/>What techniques will be available to run media businesses in 2020, 2022, 2024? (Wendell)
+
+=== As-yet unclaimed ===
 # Feedback on the IAB proposal;
 # Feedback on the issue of domain names / identity / first party that Wendell brought up at [https://www.w3.org/Privacy/permissions-ws-2018/papers/brad-kulick.pdf W3C User Consent 2018-10]
 #* A concept of a <em>Generalized Same Origin Policy</em>, which is not managed by the Domain Name System (DNS) via the [https://publicsuffix.org/ Public Suffix List]; separate the "Party System" of regulation from the DNS system.
 #* Management of regulatory compliance signalling (<em>e.g.</em>, consent- (opt-in), refusal- (opt-out)) in Consumer Premises Equipment ("the browser"), avoid in opaque server-side data stores that manage these values.
 #* Single point of pseudonymous identification (a.k.a. no more cookie copying, exposing, syncing), under obvious control.  For which uses? Under what constraints?
-# Safe Harbor APIs<br/>What techniques will be available to run media businesses in 2020, 2022, 2024?
 # Interfaces between "technologies" for chain-of-custody passing tokens between Webware and Appware and back into Webware componentry.  Whereas the Web is "open and general," Appware has proprietary technology and contractual constraints on use.
 # Separation of in-band signalling from out-of-band signalling; a.k.a. "media display mode" similar to how video (audio) is different than HTML-DOM media.
-# Discussion and definition around in-app browser use cases; reasonable user expectations for in-app browser being app vs web, different use cases for web content within apps, application of privacy standards on these browser containers
 # Topic: While it may be legally possible to implement aggregated metrics management systems for online advertising, it is likely that anything that involves the processing of personal data, e.g. audience attribution, will require verifiable user consent. Many existing consent management systems are less than adequate both from a legal and user experience perspective. What specific browser support could improve the situation?
-# Ads 101
-# Browsers 101
-# Discussion of the Chrome Privacy Sandbox explainers ([https://www.chromium.org/Home/chromium-privacy/privacy-sandbox])
