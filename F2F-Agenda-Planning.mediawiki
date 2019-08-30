@@ -9,6 +9,7 @@ There would be blocks left at the end for (a) any topics that required more disc
 Add agenda suggestions to the discussion list below. If you're interested in leading a session, add your name. 
 
 == Possible Items For Discussion ==
+=== Possible ordering ===
 # Ads 101 (Wendell, Sam, Aram)
 # Browsers and Apps 101 (Sean)
 # Discussion of the Chrome Privacy Sandbox explainers ([https://www.chromium.org/Home/chromium-privacy/privacy-sandbox])(Kleber)
@@ -16,7 +17,7 @@ Add agenda suggestions to the discussion list below. If you're interested in lea
 # Consent management (Mike O'Neill)
 # Safe Harbor APIs<br/>What techniques will be available to run media businesses in 2020, 2022, 2024? (Wendell)
 
-=== As-yet unclaimed ===
+=== As-yet unsorted/unclaimed ===
 # Feedback on the IAB proposal;
 # Feedback on the issue of domain names / identity / first party that Wendell brought up at [https://www.w3.org/Privacy/permissions-ws-2018/papers/brad-kulick.pdf W3C User Consent 2018-10]
 #* A concept of a <em>Generalized Same Origin Policy</em>, which is not managed by the Domain Name System (DNS) via the [https://publicsuffix.org/ Public Suffix List]; separate the "Party System" of regulation from the DNS system.
