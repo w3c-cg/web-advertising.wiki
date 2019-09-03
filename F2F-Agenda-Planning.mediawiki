@@ -10,11 +10,13 @@ Add agenda suggestions to the discussion list below. If you're interested in lea
 
 == Possible Items For Discussion ==
 === Possible ordering ===
+0. Intros around the table
 # Ads 101 (Wendell, Sam, Aram)
-# Browsers and Apps 101 (Sean)
+# Browsers and Apps 101 (Sean, browser folks)
+# W3C 101, how WGs start work (Alan, 15min)
 # Discussion of the Chrome Privacy Sandbox explainers ([https://www.chromium.org/Home/chromium-privacy/privacy-sandbox])(Kleber)
 # Discussion and definition around in-app browser use cases; reasonable user expectations for in-app browser being app vs web, different use cases for web content within apps, application of privacy standards on these browser containers (Sean)
-# Consent management (Mike O'Neill)
+# {Consent management (Mike O'Neill unavailable)}
 # Safe Harbor APIs<br/>What techniques will be available to run media businesses in 2020, 2022, 2024? (Wendell)
 
 === As-yet unsorted/unclaimed ===
