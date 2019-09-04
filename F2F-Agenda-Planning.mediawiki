@@ -11,7 +11,7 @@ Add agenda suggestions to the discussion list below. If you're interested in lea
 == Possible Items For Discussion ==
 === Possible ordering ===
 0. Intros around the table
-# Ads 101 (Wendell, Sam, Aram)
+# Ads 101 (Wendell, Sam, Aram, Ben)
 # Browsers and Apps 101 (Sean, browser folks)
 # W3C 101, how WGs start work (Alan, 15min)
 # Discussion of the Chrome Privacy Sandbox explainers ([https://www.chromium.org/Home/chromium-privacy/privacy-sandbox])(Kleber)
