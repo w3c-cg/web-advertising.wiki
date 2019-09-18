@@ -32,4 +32,5 @@ Add agenda suggestions to the discussion list below. If you're interested in lea
 === Appendix ===
 
 Ad terminology guide from FB - https://github.com/w3c/web-advertising/blob/master/ad-terminology.md
+
 Publisher Concern Overview - https://docs.google.com/presentation/d/1iHHVJgHiIu03Yg4JvDu2M2pctWI8TNTxWXMnSuSPpTY/edit?usp=sharing 
